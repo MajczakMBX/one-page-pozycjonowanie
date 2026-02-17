@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Maja Borek">
+        <title>Pozycjonowanie elementów na stronie internetowej</title>
+        <link rel="stylesheet" href="styl.css">
+        </head>
+        <body>
+            <div class="sidenav">
+            <a href="#dol">Przejdź do końca strony</a>
+            <a href="#gora">Przejdź do góry strony</a>
+            <a href="#position">Właściwość CSS position</a>
+            <a href="#boxmodel">Box Model</a>
+            <a href="#flexbox-grid">Flexbox vs Grid</a>
+            <a href="#centrowanie">Wyrównywanie elementów (Centrowanie)</a>
+            </div>
+            <div id="main">
+                <h1 id="gora">
+                    Pozycjonowanie w CSS: Od Podstaw do Masteringu
+                </h1>
+                <h2>Zrozumienie, jak rozmieszczać elementy na stronie, to fundament tworzenia nowoczesnych layoutów. Korzystając z najlepszych praktyk dokumentacji technicznej, przedstawiamy kompletny przewodnik po właściwościach <code>position</code>, <code>flexbox</code> oraz <code>grid</code>.</h2>
+                <ol>
+                    <li>
+                        <h3 id="position">Właściwość CSS <code>position</code></h3>
+                        <p>
+                            Właściwość <code>position</code> określa rodzaj metody pozycjonowania użytej dla elementu. Istnieje pięć głównych wartości:
+                        </p>
+                        <ul>
+                            <li><strong>Static (Domyślne):</strong> Elementy układają się zgodnie z normalnym przepływem strony. Nie reagują na właściwości top, bottom, left, right.</li>
+                            <li><strong>Relative:</strong> Element jest pozycjonowany względem swojej normalnej pozycji. Umożliwia przesuwanie elementu bez wpływu na układ pozostałych.</li>
+                            <li><strong>Fixed:</strong> Element jest relatywny względem okna przeglądarki (viewport). Zostaje w tym samym miejscu nawet podczas przewijania strony.</li>
+                            <li><strong>Absolute:</strong> Pozycjonowany względem najbliższego pozycjonowanego przodka (zamiast okna przeglądarki).</li>
+                            <li><strong>Sticky:</strong> Hybryda <code>relative</code> i <code>fixed</code>. Element "przykleja się" do krawędzi podczas przewijania, gdy osiągnie określony punkt.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3 id="boxmodel">Box Model – Serce Layoutu</h3>
+                        <p>Każdy element HTML to w rzeczywistości prostokątne pudełko. Zrozumienie Box Model jest kluczowe, aby precyzyjnie kontrolować odstępy:</p>
+                        <ol>
+                            <li><strong>Content:</strong> Tekst lub obraz.</li>
+                            <li><strong>Padding:</strong> Przezroczysty obszar wokół zawartości (wewnątrz obramowania).</li>
+                            <li><strong>Border:</strong> Obramowanie wokół paddingu.</li>
+                            <li><strong>Margin:</strong> Przezroczysty obszar na zewnątrz obramowania, oddzielający element od innych.</li>
+                        </ol>
+                    </li>
+                    <li>
+                        <h3 id="flexbox-grid">Flexbox vs Grid: Który wybrać?</h3>
+                        <p>Współczesne projektowanie stron opiera się na dwóch potężnych modułach:</p>
+                        <h4>CSS Flexbox (One-dimensional)</h4>
+                        <p>Zaprojektowany do układania elementów w jednym kierunku (wiersz lub kolumna).</p>
+                        <ul>
+                            <li>Kluczowe właściwości: <code>justify-content</code> (wyrównanie w poziomie), <code>align-items</code> (wyrównanie w pionie), <code>flex-wrap</code>.</li>
+                            <li>Zastosowanie: Nawigacje, wyśrodkowywanie elementów, proste rzędy kart.</li>
+                        </ul>
+                        <h4>CSS Grid (Two-dimensional)</h4>
+                        <p>System oparty na siatce, obsługujący jednocześnie kolumny i wiersze.</p>
+                        <ul>
+                            <li>Kluczowe właściwości: <code>grid-template-columns</code>, <code>grid-gap</code>, <code>grid-area</code>.</li>
+                            <li>Zastosowanie: Złożone układy całych stron, galerie zdjęć, dashboardy.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h3 id="centrowanie">Wyrównywanie elementów (Centrowanie)</h3>
+                        <p>Jedynym z najczęstszych pytań jest: "Jak wyśrodkować div?". Dzięki nowoczesnemu CSS jest to prostsze niż kiedykolwiek:</p>
+                        <h4>Triki Flexbox:</h4>
+                        <p class="code">
+                            CSS:<br>
+                            <code>
+                                display: flex;<br>
+                                justify-content: center;<br>
+                                align-items: center;<br>
+                                height: 100vh;<br>
+                            </code>
+                        </p>
+                    </li>
+                </ol>
+                <footer>
+                    <p id="dol">© 2024 Maja Borek. Wszystkie prawa zastrzeżone.</p>
+                </footer>
+            </div>
+        </body>
+</html>
